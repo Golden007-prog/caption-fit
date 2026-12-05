@@ -1,0 +1,23 @@
+[
+  {
+    "name": "General screening",
+    "maxCps": 20,
+    "maxLineChars": 42,
+    "maxLines": 2,
+    "minGapMs": 80
+  },
+  {
+    "name": "Reading practice",
+    "maxCps": 13,
+    "maxLineChars": 36,
+    "maxLines": 2,
+    "minGapMs": 150
+  },
+  {
+    "name": "Narrow display",
+    "maxCps": 17,
+    "maxLineChars": 28,
+    "maxLines": 2,
+    "minGapMs": 90
+  }
+]

@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#181f25"><title>Caption Fit · Subtitle workbench</title><link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script></head>
+<body><header><b class="brand"><span aria-hidden="true">CC</span> Caption Fit</b><a href="https://github.com/Golden007-prog/caption-fit">GitHub ↗</a></header>
+<main><div class="intro"><h1>Give every line time.</h1><p>Check subtitle pacing, repair a cue, and export the revised SRT. Your text stays in this tab.</p></div>
+<div class="controls"><label>Example<select id="sample" disabled><option value="">Choose an example</option></select></label><label>Reading profile<select id="profile" disabled></select></label><label class="file">Open SRT<input id="file" type="file" accept=".srt,text/plain" disabled></label><button id="download" class="primary" disabled>Export SRT ↓</button></div>
+<details><summary>Paste SRT text</summary><label for="source">Subtitle source</label><textarea id="source" rows="5" spellcheck="false"></textarea><button id="load" disabled>Load pasted subtitles</button></details>
+<p id="status" role="status" aria-live="polite">Loading the workbench…</p>
+<div class="workspace"><section class="timeline" aria-labelledby="timeline-title"><div class="section-head"><h2 id="timeline-title">Cue list</h2><span id="totals"></span></div><p id="limits"></p><div id="cues"></div></section>
+<section class="editor" aria-labelledby="cue-heading"><div class="section-head"><h2 id="cue-heading">Edit cue</h2><span id="position"></span></div>
+<div id="preview" aria-label="Subtitle preview"></div><div id="metrics"></div><form id="edit">
+<div class="time"><label for="start">Start<input id="start" spellcheck="false" autocomplete="off" required></label><label for="end">End<input id="end" spellcheck="false" autocomplete="off" required></label></div>
+<label for="text">Cue text<textarea id="text" rows="4" required></textarea></label>
+<div class="edit-actions"><button class="primary" id="save" type="submit" disabled>Save cue</button><span>Ctrl / ⌘ + Enter to save</span></div></form></section></div>
+</main></body></html>
