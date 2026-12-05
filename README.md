@@ -1,6 +1,6 @@
 # Caption Fit
 
-Find subtitles that disappear too quickly, run across a cut, or crowd a narrow display. Open an SRT, choose a reading profile, and repair the flagged cues in your browser. All subtitle processing takes place in your tab.
+Find subtitles that disappear too quickly, overlap another cue, or crowd a narrow display. Open an SRT, choose a reading profile, and repair the flagged cues in your browser. All subtitle processing takes place in your tab.
 
 [Open Caption Fit](https://golden007-prog.github.io/caption-fit/)
 
